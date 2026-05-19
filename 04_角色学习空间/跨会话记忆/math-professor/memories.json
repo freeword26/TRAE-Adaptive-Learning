@@ -1,0 +1,39 @@
+// 永久保留 [KEEP]
+{
+  "a7a1b60a7b879d1a13b0c80ca607137f": {
+    "memory_id": "a7a1b60a7b879d1a13b0c80ca607137f",
+    "memory_type": "episodic",
+    "priority": "high",
+    "content": "用户询问了微积分的基本概念",
+    "context": {},
+    "tags": [
+      "微积分",
+      "数学",
+      "用户提问"
+    ],
+    "source_session_id": "default",
+    "created_at": "2026-02-19T07:25:20.756969",
+    "last_accessed": "2026-02-19T07:25:20.782308",
+    "access_count": 1,
+    "confidence": 0.9,
+    "importance": 0.8
+  },
+  "53f2bfa3fdbcb23676adbe7a36e98469": {
+    "memory_id": "53f2bfa3fdbcb23676adbe7a36e98469",
+    "memory_type": "episodic",
+    "priority": "high",
+    "content": "用户询问了线性代数的矩阵运算",
+    "context": {},
+    "tags": [
+      "线性代数",
+      "数学",
+      "用户提问"
+    ],
+    "source_session_id": "default",
+    "created_at": "2026-02-19T07:25:20.762501",
+    "last_accessed": "2026-02-19T07:25:20.762502",
+    "access_count": 0,
+    "confidence": 0.9,
+    "importance": 0.8
+  }
+}

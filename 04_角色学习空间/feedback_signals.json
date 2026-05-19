@@ -1,0 +1,228 @@
+// 永久保留 [KEEP]
+[
+  {
+    "signal_id": "adbc47d10a86fb112d927f6d83da2da4",
+    "learner_id": "088792765d600acb19b79593a47e02e8",
+    "feedback_type": "explicit",
+    "feedback_source": "rating",
+    "category": "knowledge_mastery",
+    "content": "学习自适应学习引擎的核心概念",
+    "rating": 5,
+    "comment": "学习内容清晰，易于理解",
+    "tags": ["清晰", "易懂", "实用"],
+    "confidence": 0.9,
+    "importance": 0.8,
+    "sentiment": "positive",
+    "sentiment_score": 0.95,
+    "timestamp": "2026-02-19T07:16:39.982271",
+    "context": {
+      "session_id": "session_001",
+      "goal_id": "goal_001",
+      "skill_id": "skill_sm_001",
+      "skill_name": "全局管理",
+      "card_id": "59041308243e8a7736f37c9bcecd93d4",
+      "card_name": "自适应学习系统",
+      "device_type": "PC",
+      "os_type": "Windows",
+      "browser_type": "Chrome",
+      "location": "中国",
+      "timezone": "Asia/Shanghai"
+    },
+    "metadata": {
+      "learning_duration": 30.0,
+      "learning_progress": 0.5,
+      "learning_effectiveness": 0.9,
+      "previous_feedback": [],
+      "follow_up_actions": []
+    }
+  },
+  {
+    "signal_id": "350199f8db4cbb269a60a5b58cc9fb6a",
+    "learner_id": "088792765d600acb19b79593a47e02e8",
+    "feedback_type": "implicit",
+    "feedback_source": "behavior",
+    "category": "knowledge_mastery",
+    "content": "学习效果良好，掌握了核心概念",
+    "behavior_type": "completion",
+    "behavior_data": {
+      "completion_rate": 1.0,
+      "time_spent": 30.0,
+      "revisit_count": 0
+    },
+    "confidence": 0.9,
+    "importance": 0.8,
+    "sentiment": "positive",
+    "sentiment_score": 0.9,
+    "timestamp": "2026-02-19T07:16:40.015995",
+    "context": {
+      "session_id": "session_001",
+      "goal_id": "goal_001",
+      "skill_id": "skill_sm_001",
+      "skill_name": "全局管理",
+      "card_id": "59041308243e8a7736f37c9bcecd93d4",
+      "card_name": "自适应学习系统",
+      "device_type": "PC",
+      "os_type": "Windows",
+      "browser_type": "Chrome",
+      "location": "中国",
+      "timezone": "Asia/Shanghai"
+    },
+    "metadata": {
+      "learning_duration": 30.0,
+      "learning_progress": 0.5,
+      "learning_effectiveness": 0.9,
+      "previous_feedback": ["adbc47d10a86fb112d927f6d83da2da4"],
+      "follow_up_actions": []
+    }
+  },
+  {
+    "signal_id": "6c29ba5bc895bcda7a78d49e5f38b561",
+    "learner_id": "088792765d600acb19b79593a47e02e8",
+    "feedback_type": "explicit",
+    "feedback_source": "rating",
+    "category": "knowledge_mastery",
+    "content": "学习自适应学习引擎的核心概念",
+    "rating": 4,
+    "comment": "学习内容实用，但需要更多实例",
+    "tags": ["实用", "需要实例"],
+    "confidence": 0.9,
+    "importance": 0.8,
+    "sentiment": "positive",
+    "sentiment_score": 0.85,
+    "timestamp": "2026-02-19T07:19:05.111729",
+    "context": {
+      "session_id": "session_002",
+      "goal_id": "goal_001",
+      "skill_id": "skill_sm_002",
+      "skill_name": "项目协调",
+      "card_id": "59041308243e8a7736f37c9bcecd93d4",
+      "card_name": "自适应学习系统",
+      "device_type": "PC",
+      "os_type": "Windows",
+      "browser_type": "Chrome",
+      "location": "中国",
+      "timezone": "Asia/Shanghai"
+    },
+    "metadata": {
+      "learning_duration": 30.0,
+      "learning_progress": 0.4,
+      "learning_effectiveness": 0.85,
+      "previous_feedback": [],
+      "follow_up_actions": ["增加实例", "提供更多案例"]
+    }
+  },
+  {
+    "signal_id": "339152888cdcd6fe8fe5843dfcee46e3",
+    "learner_id": "088792765d600acb19b79593a47e02e8",
+    "feedback_type": "implicit",
+    "feedback_source": "behavior",
+    "category": "knowledge_mastery",
+    "content": "学习效果良好，掌握了核心概念",
+    "behavior_type": "completion",
+    "behavior_data": {
+      "completion_rate": 0.9,
+      "time_spent": 30.0,
+      "revisit_count": 1
+    },
+    "confidence": 0.9,
+    "importance": 0.8,
+    "sentiment": "positive",
+    "sentiment_score": 0.88,
+    "timestamp": "2026-02-19T07:19:05.115758",
+    "context": {
+      "session_id": "session_002",
+      "goal_id": "goal_001",
+      "skill_id": "skill_sm_002",
+      "skill_name": "项目协调",
+      "card_id": "59041308243e8a7736f37c9bcecd93d4",
+      "card_name": "自适应学习系统",
+      "device_type": "PC",
+      "os_type": "Windows",
+      "browser_type": "Chrome",
+      "location": "中国",
+      "timezone": "Asia/Shanghai"
+    },
+    "metadata": {
+      "learning_duration": 30.0,
+      "learning_progress": 0.4,
+      "learning_effectiveness": 0.85,
+      "previous_feedback": ["6c29ba5bc895bcda7a78d49e5f38b561"],
+      "follow_up_actions": []
+    }
+  },
+  {
+    "signal_id": "c2cbca2ce9a65ebde003fb0a42116d4e",
+    "learner_id": "088792765d600acb19b79593a47e02e8",
+    "feedback_type": "explicit",
+    "feedback_source": "rating",
+    "category": "knowledge_mastery",
+    "content": "学习自适应学习引擎的核心概念",
+    "rating": 4,
+    "comment": "学习内容系统，但需要更多实践",
+    "tags": ["系统", "需要实践"],
+    "confidence": 0.9,
+    "importance": 0.8,
+    "sentiment": "positive",
+    "sentiment_score": 0.82,
+    "timestamp": "2026-02-19T07:19:25.059881",
+    "context": {
+      "session_id": "session_003",
+      "goal_id": "goal_002",
+      "skill_id": "skill_skmgr_001",
+      "skill_name": "技能管理",
+      "card_id": "59041308243e8a7736f37c9bcecd93d4",
+      "card_name": "自适应学习系统",
+      "device_type": "PC",
+      "os_type": "Windows",
+      "browser_type": "Chrome",
+      "location": "中国",
+      "timezone": "Asia/Shanghai"
+    },
+    "metadata": {
+      "learning_duration": 30.0,
+      "learning_progress": 0.3,
+      "learning_effectiveness": 0.8,
+      "previous_feedback": [],
+      "follow_up_actions": ["增加实践环节", "提供实践项目"]
+    }
+  },
+  {
+    "signal_id": "2eb7d9119403fd3c7caec70720af499e",
+    "learner_id": "088792765d600acb19b79593a47e02e8",
+    "feedback_type": "implicit",
+    "feedback_source": "behavior",
+    "category": "knowledge_mastery",
+    "content": "学习效果良好，掌握了核心概念",
+    "behavior_type": "completion",
+    "behavior_data": {
+      "completion_rate": 0.85,
+      "time_spent": 30.0,
+      "revisit_count": 2
+    },
+    "confidence": 0.9,
+    "importance": 0.8,
+    "sentiment": "positive",
+    "sentiment_score": 0.85,
+    "timestamp": "2026-02-19T07:19:25.064071",
+    "context": {
+      "session_id": "session_003",
+      "goal_id": "goal_002",
+      "skill_id": "skill_skmgr_001",
+      "skill_name": "技能管理",
+      "card_id": "59041308243e8a7736f37c9bcecd93d4",
+      "card_name": "自适应学习系统",
+      "device_type": "PC",
+      "os_type": "Windows",
+      "browser_type": "Chrome",
+      "location": "中国",
+      "timezone": "Asia/Shanghai"
+    },
+    "metadata": {
+      "learning_duration": 30.0,
+      "learning_progress": 0.3,
+      "learning_effectiveness": 0.8,
+      "previous_feedback": ["c2cbca2ce9a65ebde003fb0a42116d4e"],
+      "follow_up_actions": []
+    }
+  }
+]

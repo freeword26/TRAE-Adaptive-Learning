@@ -1,0 +1,22 @@
+// 永久保留 [KEEP]
+{
+  "e1d4490ff46d0c9b2ff6768e0d81d256": {
+    "session_id": "e1d4490ff46d0c9b2ff6768e0d81d256",
+    "start_time": "2026-02-19T07:25:20.776134",
+    "end_time": "2026-02-19T07:25:20.789159",
+    "user_id": "user123",
+    "role_id": "math-professor",
+    "topics": [
+      "数学",
+      "微积分",
+      "线性代数"
+    ],
+    "entities": [
+      "微积分",
+      "线性代数"
+    ],
+    "key_memories": [],
+    "summary": "用户完成了数学问题的咨询",
+    "created_at": "2026-02-19T07:25:20.776136"
+  }
+}

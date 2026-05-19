@@ -1,0 +1,11 @@
+// 永久保留 [KEEP]
+{
+  "490ff0107603257d6d0f8c931bc39e29": {
+    "association_id": "490ff0107603257d6d0f8c931bc39e29",
+    "source_memory_id": "a7a1b60a7b879d1a13b0c80ca607137f",
+    "target_memory_id": "53f2bfa3fdbcb23676adbe7a36e98469",
+    "relation_type": "related",
+    "strength": 0.7,
+    "created_at": "2026-02-19T07:25:20.770691"
+  }
+}
